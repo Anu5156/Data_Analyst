@@ -370,7 +370,7 @@ python python/PANDAS/pandas_exercise.py
 
 ```
  ┌──────────┐    ┌──────────┐    ┌──────────┐    ┌──────────┐    ┌──────────┐
- │  Raw     │───▶│  Load    │───▶│ Explore  │───▶│  Clean   │───▶│ Analyze  │
+ │  Raw     │───▶│  Load   │───▶│ Explore │───▶│  Clean  │───▶│ Analyze │
  │  Data    │    │          │    │          │    │          │    │          │
  └──────────┘    └──────────┘    └──────────┘    └──────────┘    └──────────┘
                  read_csv()      head()           dropna()        mean()
