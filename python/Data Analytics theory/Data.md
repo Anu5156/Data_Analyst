@@ -14,7 +14,7 @@ An example of descriptive analytics is generating reports to provide a view of a
 >they use the findings from descriptive analytics to discover the cause of these events.
 >performance indicators are further investigated to discover why these events improved or became worse. Generally, this process occurs in three steps:
 
-a.Identify anomalies in the data. These anomalies might be unexpected changes in a metric or a particular market.
+a.Identify anomalies in  the data. These anomalies might be unexpected changes in a metric or a particular market.
 
 b.Collect data that's related to these anomalies.
 
@@ -29,7 +29,7 @@ c.Use statistical techniques to discover relationships and trends that explain t
 >By analyzing past decisions and events, organizations can estimate the likelihood of different outcomes.
 
 
-5.Artificial Intelligence
+5.Artificial Intelligence(AI)
 >Artificial Intelligence (AI) helps answer questions about your data. 
 >AI refers to the simulation of human intelligence in machines that are programmed to think, learn, and adapt. In the context of analytics, AI enables systems to process vast amounts of data, recognize patterns, and deliver insights with minimal human intervention.
 
@@ -39,7 +39,7 @@ The following sections highlight these different roles in data and the specific 
 
 >Business analyst:a specialist in interpreting the data that comes from the visualization
 
->Data analyst:A data analyst enables businesses to maximize the value of their data assets through visualization and reporting tools such as Microsoft Power BI. Data analysts are responsible for profiling, cleaning, and transforming data.
+>Data analyst: A data analyst enables businesses to maximize the value of their data assets through visualization and reporting tools such as Microsoft Power BI. Data analysts are responsible for profiling, cleaning, and transforming data.
 
 A data analyst is also responsible for the management of Power BI assets, including reports, dashboards, workspaces, and the underlying semantic models that are used in the reports
 
