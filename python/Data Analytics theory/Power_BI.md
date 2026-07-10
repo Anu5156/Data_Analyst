@@ -5,7 +5,7 @@ Power BI can scale from simple reports using a single data source to reports req
 Power BI is an essential tool to data analysts and their organization; however, all data professionals benefit from understanding how Power BI works to explore and present data insights within organizations.
 
 
-## Use Power BI
+## Use Power BI:
 
 In order to create reports with Power BI, you must first understand the tools necessary. There are three primary components to Power BI:
 
@@ -19,7 +19,7 @@ In order to create reports with Power BI, you must first understand the tools ne
 
 >Power BI Mobile allows consumers to view reports in a mobile-optimized format. You can create these optimized report views in Power BI Desktop.
 
-## Building blocks of Power BI
+## Building blocks of Power BI:
 
 >The building blocks of Power BI are semantic models and visualizations. Create a semantic model and then use visuals to build a report. Let's explore these items in more detail and how they relate to the flow of Power BI.
 
@@ -37,7 +37,7 @@ In Power BI Desktop, when you create a visualization (also called visual), you a
 
 
 
-## Create a dashboard
+## Create a dashboard:
 In the Power BI service, you can also create dashboards after you've published a report. Dashboards consist of a single page made up of tiles. Add tiles to a dashboard by pinning a visual in a report to the dashboard. Tiles aren't interactive like visuals, so when a user interacts with the tile, they go to the underlying report for more information.
 
 Dashboards are an excellent way to provide high-level information to consumers. Similar to a dashboard in a vehicle, include the most important information in a dashboard. Then consumers can go to the report for more details.
